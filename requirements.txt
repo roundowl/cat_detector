@@ -1,0 +1,6 @@
+dirigera
+ultralytics
+httpx
+python-telegram-bot
+dotenv
+sentry-sdk
